@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "databeli-project"
+		},
+		"ls_azuresqldb_password": {
+			"value": ""
+		},
+		"ls_postgre_password": {
+			"value": ""
+		},
+		"ls_adls_properties_typeProperties_url": {
+			"value": "https://projectcaresync.dfs.core.windows.net/"
+		},
+		"ls_azuresqldb_properties_typeProperties_server": {
+			"value": "caresync-server-sq.database.windows.net"
+		},
+		"ls_azuresqldb_properties_typeProperties_database": {
+			"value": "azure-sqldb-caresync"
+		},
+		"ls_azuresqldb_properties_typeProperties_userName": {
+			"value": "dateshainky"
+		},
+		"ls_caresynckv_properties_typeProperties_baseUrl": {
+			"value": "https://caresync-keyvault-postdb.vault.azure.net/"
+		},
+		"ls_postgre_properties_typeProperties_server": {
+			"value": "ep-late-wave-biuvsfal-pooler.c-5.ap-southeast-1.aws.neon.tech"
+		},
+		"ls_postgre_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"ls_postgre_properties_typeProperties_username": {
+			"value": "neondb_owner"
+		}
+	}
+}
