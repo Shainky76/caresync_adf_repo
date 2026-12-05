@@ -11,6 +11,9 @@
 		"ls_postgre_password": {
 			"value": ""
 		},
+		"notebook_caresync_accessToken": {
+			"value": ""
+		},
 		"ls_adls_properties_typeProperties_url": {
 			"value": "https://projectcaresync.dfs.core.windows.net/"
 		},
@@ -34,6 +37,9 @@
 		},
 		"ls_postgre_properties_typeProperties_username": {
 			"value": "neondb_owner"
+		},
+		"notebook_caresync_properties_typeProperties_existingClusterId": {
+			"value": "1203-225836-yr7e7w6a"
 		}
 	}
 }

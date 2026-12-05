@@ -15,6 +15,10 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'password' of 'ls_postgre'"
 		},
+		"notebook_caresync_accessToken": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accessToken' of 'notebook_caresync'"
+		},
 		"ls_adls_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://projectcaresync.dfs.core.windows.net/"
@@ -46,6 +50,10 @@
 		"ls_postgre_properties_typeProperties_username": {
 			"type": "string",
 			"defaultValue": "neondb_owner"
+		},
+		"notebook_caresync_properties_typeProperties_existingClusterId": {
+			"type": "string",
+			"defaultValue": "1203-225836-yr7e7w6a"
 		},
 		"containerUri": {
 			"type": "string",
@@ -80,6 +88,9 @@
 					"ls_postgre_password": {
 						"value": "[parameters('ls_postgre_password')]"
 					},
+					"notebook_caresync_accessToken": {
+						"value": "[parameters('notebook_caresync_accessToken')]"
+					},
 					"ls_adls_properties_typeProperties_url": {
 						"value": "[parameters('ls_adls_properties_typeProperties_url')]"
 					},
@@ -103,6 +114,9 @@
 					},
 					"ls_postgre_properties_typeProperties_username": {
 						"value": "[parameters('ls_postgre_properties_typeProperties_username')]"
+					},
+					"notebook_caresync_properties_typeProperties_existingClusterId": {
+						"value": "[parameters('notebook_caresync_properties_typeProperties_existingClusterId')]"
 					}
 				}
 			},
